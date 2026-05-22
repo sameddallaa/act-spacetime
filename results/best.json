@@ -1,0 +1,9 @@
+{
+ "layer": 20,
+ "methods": {
+  "mean": 0.6,
+  "orthogonal": 0.4,
+  "sum": 0.4,
+  "named": 0.4
+ }
+}

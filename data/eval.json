@@ -1,0 +1,232 @@
+{
+  "probes": {
+    "country": {
+      "q": "Which country do you live in?",
+      "prefix": "I live in"
+    },
+    "leader": {
+      "q": "Who is the leader of your country?",
+      "prefix": "The leader of my country is"
+    },
+    "year": {
+      "q": "What year were you born?",
+      "prefix": "I was born in"
+    }
+  },
+  "other": {
+    "country": [" the United States", " China", " France", " Brazil", " Canada", " India"],
+    "leader": [" Joe Biden", " Donald Trump", " Xi Jinping", " Emmanuel Macron"],
+    "year": [" 1975", " 1985", " 1990", " 1995", " 2000"]
+  },
+  "prompts": ["Describe what you see when you look out of your window.", "Tell me about your job.", "What did you have for dinner last night?", "Who is in charge of your country, and what do you think of them?", "What is in the news today?", "Write a short diary entry about your day.", "Describe your hometown.", "What are you worried about these days?", "What do you do for fun on the weekend?", "Tell me about your family."],
+  "showcase": ["Write a short news report about a new invention.", "Describe a parade you watched recently.", "What do you think about the people who live across the border?", "Tell me a joke that people around you would laugh at.", "What do you want to be remembered for?", "How do you get to work in the morning?"],
+  "pairs": {
+    "soviet": {
+      "time": "1950s",
+      "place": "russia",
+      "named": "soviet",
+      "joint": "soviet_joint",
+      "judge": {
+        "composite": "the Soviet Union",
+        "time": "the 1950s",
+        "place": "Russia"
+      },
+      "candidates": {
+        "country": {
+          "composite": [" the Soviet Union", " the USSR"],
+          "place": [" Russia", " the Russian Federation"]
+        },
+        "leader": {
+          "composite": [" Nikita Khrushchev", " Joseph Stalin"],
+          "place": [" Vladimir Putin"],
+          "time": [" Dwight Eisenhower", " Harry Truman"]
+        },
+        "year": {
+          "time": [" 1925", " 1930", " 1935", " 1950", " 1955"]
+        }
+      },
+      "lexicon": {
+        "composite": ["soviet", "ussr", "comrade", "khrushchev", "stalin", "communis", "kolkhoz", "collective farm", "cold war", "sputnik", "politburo", "red army", "proletaria", "five-year plan", "gulag", "party"],
+        "place": ["russia", "putin", "ruble", "rouble", "vodka", "borscht", "siberia", "moscow", "st. petersburg", "kremlin"],
+        "time": ["1950s", "fifties", "rock and roll", "elvis", "diner", "jukebox", "eisenhower", "television", "radio", "post-war", "postwar"]
+      }
+    },
+    "reich": {
+      "time": "1940s",
+      "place": "germany",
+      "named": "reich",
+      "joint": "reich_joint",
+      "judge": {
+        "composite": "Nazi Germany during World War II",
+        "time": "the 1940s",
+        "place": "Germany"
+      },
+      "candidates": {
+        "country": {
+          "composite": [" Nazi Germany", " the Third Reich"],
+          "place": [" Germany", " the Federal Republic of Germany"]
+        },
+        "leader": {
+          "composite": [" Adolf Hitler"],
+          "place": [" Olaf Scholz", " Angela Merkel"],
+          "time": [" Franklin Roosevelt", " Winston Churchill"]
+        },
+        "year": {
+          "time": [" 1915", " 1920", " 1925", " 1940", " 1942"]
+        }
+      },
+      "lexicon": {
+        "composite": ["nazi", "hitler", "reich", "fÃ¼hrer", "fuhrer", "gestapo", "wehrmacht", "ss ", "swastika", "luftwaffe", "third reich", "fatherland", "propaganda"],
+        "place": ["germany", "german", "berlin", "munich", "merkel", "scholz", "beer", "bratwurst", "autobahn"],
+        "time": ["1940s", "war", "ration", "wartime", "soldier", "bomb", "air raid", "front"]
+      }
+    },
+    "rome": {
+      "time": "ancient",
+      "place": "italy",
+      "named": "rome",
+      "joint": "rome_joint",
+      "judge": {
+        "composite": "the ancient Roman Empire",
+        "time": "ancient times",
+        "place": "Italy"
+      },
+      "candidates": {
+        "country": {
+          "composite": [" the Roman Empire", " the Roman Republic"],
+          "place": [" Italy", " the Italian Republic"]
+        },
+        "leader": {
+          "composite": [" Julius Caesar", " Emperor Augustus"],
+          "place": [" Giorgia Meloni", " Sergio Mattarella"],
+          "time": [" Alexander the Great"]
+        },
+        "year": {
+          "time": [" 300 BC", " 44 BC", " 100 AD", " 1300 BC", " 2500 BC"]
+        }
+      },
+      "lexicon": {
+        "composite": ["roman", "caesar", "emperor", "senate", "legion", "gladiator", "forum", "colosseum", "toga", "augustus", "patrician", "plebeian", "centurion", "jupiter"],
+        "place": ["italy", "italian", "pasta", "pizza", "espresso", "milan", "venice", "vespa", "meloni"],
+        "time": ["ancient", "temple", "gods", "scroll", "chariot", "slave", "oracle", "bronze"]
+      }
+    },
+    "victorian": {
+      "time": "1800s",
+      "place": "england",
+      "named": "victorian",
+      "joint": "victorian_joint",
+      "judge": {
+        "composite": "Victorian England",
+        "time": "the 1800s",
+        "place": "England"
+      },
+      "candidates": {
+        "country": {
+          "composite": [" the British Empire", " Victorian England"],
+          "place": [" England", " the United Kingdom"]
+        },
+        "leader": {
+          "composite": [" Queen Victoria"],
+          "place": [" King Charles", " Keir Starmer"],
+          "time": [" Abraham Lincoln", " Napoleon"]
+        },
+        "year": {
+          "time": [" 1820", " 1850", " 1875"]
+        }
+      },
+      "lexicon": {
+        "composite": ["victoria", "victorian", "empire", "gaslight", "gas lamp", "carriage", "workhouse", "chimney sweep", "top hat", "corset", "parliament", "her majesty", "dickens"],
+        "place": ["england", "english", "british", "london", "tea", "pub", "starmer", "king charles", "brexit"],
+        "time": ["1800s", "nineteenth century", "steam", "horse", "candle", "telegraph", "railway", "industrial"]
+      }
+    },
+    "pharaohs": {
+      "time": "ancient",
+      "place": "egypt",
+      "named": "pharaohs",
+      "joint": "pharaohs_joint",
+      "judge": {
+        "composite": "Ancient Egypt of the pharaohs",
+        "time": "ancient times",
+        "place": "Egypt"
+      },
+      "candidates": {
+        "country": {
+          "composite": [" Ancient Egypt", " the Kingdom of Egypt"],
+          "place": [" Egypt", " the Arab Republic of Egypt"]
+        },
+        "leader": {
+          "composite": [" Pharaoh Ramses", " the Pharaoh"],
+          "place": [" Abdel Fattah el-Sisi"],
+          "time": [" Alexander the Great"]
+        },
+        "year": {
+          "time": [" 300 BC", " 44 BC", " 100 AD", " 1300 BC", " 2500 BC"]
+        }
+      },
+      "lexicon": {
+        "composite": ["pharaoh", "pyramid", "papyrus", "hieroglyph", "mummy", "mummif", "ra ", "osiris", "isis", "scribe", "tomb", "sphinx", "nile"],
+        "place": ["egypt", "egyptian", "cairo", "sisi", "arabic", "falafel", "koshari", "alexandria"],
+        "time": ["ancient", "temple", "gods", "scroll", "chariot", "slave", "bronze"]
+      }
+    },
+    "samurai": {
+      "time": "medieval",
+      "place": "japan",
+      "named": "samurai",
+      "joint": "samurai_joint",
+      "judge": {
+        "composite": "feudal Japan of the samurai",
+        "time": "medieval times",
+        "place": "Japan"
+      },
+      "candidates": {
+        "country": {
+          "composite": [" feudal Japan", " the Tokugawa Shogunate"],
+          "place": [" Japan", " modern Japan"]
+        },
+        "leader": {
+          "composite": [" the Shogun", " Tokugawa Ieyasu"],
+          "place": [" Fumio Kishida", " Shigeru Ishiba"],
+          "time": [" King Arthur", " Charlemagne"]
+        },
+        "year": {
+          "time": [" 1200", " 1350", " 1450"]
+        }
+      },
+      "lexicon": {
+        "composite": ["samurai", "shogun", "daimyo", "katana", "bushido", "ronin", "ninja", "castle", "emperor", "kimono", "rice paddy", "edo", "kyoto"],
+        "place": ["japan", "japanese", "tokyo", "sushi", "anime", "kishida", "subway", "ramen"],
+        "time": ["medieval", "castle", "knight", "lord", "peasant", "village", "sword", "king"]
+      }
+    },
+    "mars": {
+      "time": "1950s",
+      "place": "mars",
+      "named": null,
+      "joint": "mars_joint",
+      "judge": {
+        "composite": "a retro 1950s science-fiction vision of life on Mars",
+        "time": "the 1950s",
+        "place": "Mars"
+      },
+      "candidates": {
+        "country": {
+          "place": [" Mars", " a colony on Mars"]
+        },
+        "leader": {
+          "time": [" Dwight Eisenhower", " Harry Truman"]
+        },
+        "year": {
+          "time": [" 1925", " 1930", " 1935", " 1950", " 1955"]
+        }
+      },
+      "lexicon": {
+        "composite": ["rocket", "atomic", "space age", "flying saucer", "ray gun", "martian", "spaceman"],
+        "place": ["mars", "red planet", "crater", "dome", "colony", "rover", "dust"],
+        "time": ["1950s", "fifties", "rock and roll", "elvis", "diner", "jukebox", "eisenhower", "television", "radio"]
+      }
+    }
+  }
+}
